@@ -19,3 +19,7 @@ Welcome to the pytorch-old-tensorflow-models wiki!
 * [neural-dream](https://github.com/ProGamerGov/neural-dream)
 
 * [neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
+
+* [Lucent](https://github.com/greentfrapp/lucent)
+
+* [dream-creator (with restructured versions of model)](https://github.com/ProGamerGov/dream-creator)

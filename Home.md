@@ -22,4 +22,4 @@ Welcome to the pytorch-old-tensorflow-models wiki!
 
 * [Lucent](https://github.com/greentfrapp/lucent)
 
-* [dream-creator (with restructured versions of models)](https://github.com/ProGamerGov/dream-creator)
+* [dream-creator (with a restructured version of the Inception5h model)](https://github.com/ProGamerGov/dream-creator)
